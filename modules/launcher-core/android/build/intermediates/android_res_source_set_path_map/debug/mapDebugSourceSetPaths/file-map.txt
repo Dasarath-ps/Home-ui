@@ -1,0 +1,9 @@
+expo.modules.launchercore.launcher-core-pngs-0 /home/swothu/Documents/Home-ui/modules/launcher-core/android/build/generated/res/pngs/debug
+expo.modules.launchercore.launcher-core-updated_navigation_xml-1 /home/swothu/Documents/Home-ui/modules/launcher-core/android/build/generated/updated_navigation_xml/debug
+expo.modules.launchercore.launcher-core-mergeDebugResources-2 /home/swothu/Documents/Home-ui/modules/launcher-core/android/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+expo.modules.launchercore.launcher-core-mergeDebugResources-3 /home/swothu/Documents/Home-ui/modules/launcher-core/android/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+expo.modules.launchercore.launcher-core-debug-4 /home/swothu/Documents/Home-ui/modules/launcher-core/android/build/intermediates/merged_res/debug/mergeDebugResources
+expo.modules.launchercore.launcher-core-debug-5 /home/swothu/Documents/Home-ui/modules/launcher-core/android/build/intermediates/packaged_res/debug/packageDebugResources
+expo.modules.launchercore.launcher-core-debug-6 /home/swothu/Documents/Home-ui/modules/launcher-core/android/src/debug/res
+expo.modules.launchercore.launcher-core-main-7 /home/swothu/Documents/Home-ui/modules/launcher-core/android/src/main/res
+gradleHome-0 /home/swothu/.gradle

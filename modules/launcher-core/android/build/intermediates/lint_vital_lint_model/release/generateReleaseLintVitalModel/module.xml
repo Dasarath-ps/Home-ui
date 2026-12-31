@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="/home/swothu/Documents/Home-ui/modules/launcher-core/android"
+    name=":launcher-core"
+    type="LIBRARY"
+    maven="com.homeui.launchercore:launcher-core:1.0.0"
+    agpVersion="9.2.1"
+    buildFolder="build"
+    bootClassPath="/home/swothu/Android/Sdk/platforms/android-37.0/android.jar:/home/swothu/Android/Sdk/build-tools/36.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-37.0"
+    neverShrinking="true"
+    highlightGradualR8Api="false">
+  <lintOptions
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>
